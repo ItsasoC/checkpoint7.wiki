@@ -4,9 +4,16 @@ JavaScript es un lenguaje de programación orientado a objetos y dinámico que s
 Otras ventajas: 
 * Tiene multitud de librerías para facilitar el trabajo y puedes contar con una comunidad activa (hay tutoriales, foros, código abierto, etc.).
 
-* El código se puede ejecutar tanto en el navegador como en editores, por ejemplo, CodePen. 
+* El código se puede ejecutar tanto en el navegador como en editores, por ejemplo, CodePen. En caso de querer ejecutar en navegador. hay que seguir los siguientes pasos:
+
+1. Abrir la Consola. Por ejemplo en Google Chrome, haz clic derecho en cualquier lugar de la página y selecciona "Inspeccionar". Luego ve a la pestaña "Consola". 
+2. Ejecutar el código. Busca la pestaña "Consola". Puedes escribir y ejecutar el código.
 
 * Programas importantes se han creado y/o utilizan JavaScript: Netflix, Google maps o redes sociales tales como X (twitter) y Facebook.
+
+* Front-end y Back-end: Con la introducción de Node.js, JavaScript no solo se usa en el front-end sino también en el back-end, permitiendo a los desarrolladores usar el mismo lenguaje en ambos lados de la aplicación (perfecto para el/la programadora full-stack).
+
+* Desarrollo de Aplicaciones Móviles y de Escritorio: ambas opciones son programables con JavaScript.
 
 
 # ¿Cuáles son algunos tipos de datos JS?
